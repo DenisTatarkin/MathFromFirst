@@ -1,3 +1,5 @@
+.gitignore
+map.md
 /.lake
 .github/
 .DS_Store
