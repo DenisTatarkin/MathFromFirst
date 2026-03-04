@@ -1,4 +1,4 @@
-# MathFromFirst
+# Math
 
 A personal formalization of mathematics in Lean 4, built from the ground up — just for fun.
 

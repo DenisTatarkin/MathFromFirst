@@ -1,7 +1,6 @@
-name = "MathFromFirst"
+name = "Math"
 version = "0.1.0"
 keywords = ["math"]
-defaultTargets = ["MathFromFirst"]
 
 [leanOptions]
 pp.unicode.fun = true # pretty-prints `fun a ↦ b`
